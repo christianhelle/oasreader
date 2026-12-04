@@ -6,6 +6,7 @@
 
 **Merged pull requests:**
 
+- Update xunit-dotnet monorepo [\#246](https://github.com/christianhelle/oasreader/pull/246) ([renovate[bot]](https://github.com/apps/renovate))
 - Bump Microsoft.OpenApi and Microsoft.OpenApi.YamlReader [\#244](https://github.com/christianhelle/oasreader/pull/244) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump coverlet.collector from 10.1.0 to 10.1.1 [\#242](https://github.com/christianhelle/oasreader/pull/242) ([dependabot[bot]](https://github.com/apps/dependabot))
 - Bump Microsoft.NET.Test.Sdk from 18.11.0 to 18.12.0 [\#240](https://github.com/christianhelle/oasreader/pull/240) ([dependabot[bot]](https://github.com/apps/dependabot))
